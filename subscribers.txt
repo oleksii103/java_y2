@@ -1,0 +1,3 @@
+Subscriber: Oleksandr, Number: +380505314155, Model: Samsung Galaxy A71, Weight: 171.0
+Subscriber: Maria, Number: +380753650428, Model: Redmi Note 8 pro, Weight: 167.0
+Subscriber: Ivan, Number: +380937778899, Model: Google Pixel 8, Weight: 187.0
