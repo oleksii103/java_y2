@@ -1,0 +1,1 @@
+The source module written in Java cannot avoid these procedures either, but here the main feature of Java technology reveals itself - the program is compiled into machine instructions not of a specific processor, but into instructions of the so-called Java Virtual Machine (JVM), which is a set of instructions together with a system for executing them.
